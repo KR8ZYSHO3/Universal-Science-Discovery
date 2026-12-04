@@ -1,6 +1,6 @@
 # USDR crew briefing
 
-Generated **2026-11-30 17:57 UTC**. Foreman only; not a scientific result.
+Generated **2026-12-04 06:36 UTC**. Foreman only; not a scientific result.
 
 **Do not promote this run to `cross-domain/`, `unknowns-catalog/`, or `hypotheses/` without a human.**
 Wave Factory output stays in gitignored `drafts/wave_factory/`.
@@ -14,14 +14,21 @@ Flags: skip_harvest=True, skip_scout=False
 ## Scout (Wave Factory)
 
 - wave_factory exit **0**
-- staged (gitignored): bridges=0, unknowns=0, hypotheses=0
+- staged (gitignored): bridges=30, unknowns=30, hypotheses=30
 - these are **candidates**, not findings. Human review before promote.
-  `[wave-factory] No candidates survived filtering and dedupe.`
+  `  [25] b-openalex-information-theory-evolutionary-biology-moderated-estimation- score=0.686 (c=0.92, r=0.52, n=0.17)`
+  `  [26] b-openalex-outcome-game-theory-evolutionary-biology-moderated-estimation score=0.686 (c=0.92, r=0.52, n=0.17)`
+  `  [27] b-openalex-network-theory-epidemiology-cancer-statistics-2019 score=0.680 (c=0.80, r=0.72, n=0.17)`
+  `  [28] b-openalex-information-theory-evolutionary-biology-mega7-molecular-evolu score=0.676 (c=0.85, r=0.60, n=0.17)`
+  `  [29] b-openalex-outcome-game-theory-evolutionary-biology-mega7-molecular-evol score=0.676 (c=0.85, r=0.60, n=0.17)`
+  `  [30] b-openalex-renormalization-group-machine-learning-going-deeper-with-conv score=0.669 (c=0.86, r=0.56, n=0.17)`
+  `[wave-factory] Wrote 90 YAML files under drafts/wave_factory`
+  `[wave-factory] Source mix: openalex=30`
 
 ## Unknown miner (unsolvables — you do not need to do this)
 
 - mine_unknowns exit **0**  staged unknowns=0
-  `[mine-unknowns] scanned=204 gap-hits=0 (deduped)`
+  `[mine-unknowns] scanned=484 gap-hits=0 (deduped)`
   `[mine-unknowns] staged under drafts/unknowns_harvest`
   `Promote unknowns only: python scripts/harvesters/promote_unknowns.py --apply`
   `Do not promote bridges from this path.`
@@ -36,8 +43,9 @@ Flags: skip_harvest=True, skip_scout=False
 
 - `validate_schemas.py` exit **0**
   `OK: all hypothesis, unknown-catalog, cross-domain bridge, crosscheck protocol, phenomenology, pioneer, and breakthrough-gap YAML files validate. (5 crosscheck protocols, 11 phenomenology entries, 18 pioneer entries, 24 breakthrough-gap entr`
-- `promote_wave_factory_batch.py` dry-run exit **1** (never `--apply`)
-  `[promote-wave-factory] Stage directory not found: /home/runner/work/Universal-Science-Discovery/Universal-Science-Discovery/drafts/wave_factory`
+- `promote_wave_factory_batch.py` dry-run exit **0** (never `--apply`)
+  `[promote-wave-factory] Validation OK. Planned promotions: bridges=30, unknowns=30, hypotheses=30`
+  `[promote-wave-factory] Dry-run only. Use --apply to move files.`
 - `audit_quality.py` exit **0**
   `Quality Audit Results:`
   `  ERRORS:   0`
