@@ -1,6 +1,6 @@
 # Backlog scout
 
-Generated **2026-12-17 13:55 UTC**. Operations only — not a scientific result.
+Generated **2026-12-18 13:31 UTC**. Operations only — not a scientific result.
 
 Findings: **1**. New issues this run (cap 5): 0.
 
