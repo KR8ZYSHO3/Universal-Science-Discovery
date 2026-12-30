@@ -1,8 +1,8 @@
 # Backlog scout
 
-Generated **2026-12-29 15:32 UTC**. Operations only — not a scientific result.
+Generated **2026-12-30 14:49 UTC**. Operations only — not a scientific result.
 
-Findings: **1**. New issues this run (cap 5): 1.
+Findings: **1**. New issues this run (cap 5): 0.
 
 Agents: pick `status:needs-owner` issues first, then this list, then ROADMAP.md.
 Do not promote Wave Factory. Do not invent CONFIRMED.
@@ -20,7 +20,3 @@ Unknowns with no bridge/hypothesis edge. Prime contribution targets, not auto-ge
 - `u-gap-stochastic-dissipative-least-action-fram-a71249ca`
 
 `python scripts/find_orphan_unknowns.py`
-
-## Opened this run
-
-- https://github.com/KR8ZYSHO3/Universal-Science-Discovery/issues/480
