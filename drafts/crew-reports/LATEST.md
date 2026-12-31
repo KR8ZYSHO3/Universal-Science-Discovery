@@ -1,6 +1,6 @@
 # USDR crew briefing
 
-Generated **2026-12-28 15:15 UTC**. Foreman only; not a scientific result.
+Generated **2026-12-31 13:44 UTC**. Foreman only; not a scientific result.
 
 **Do not promote this run to `cross-domain/`, `unknowns-catalog/`, or `hypotheses/` without a human.**
 Wave Factory output stays in gitignored `drafts/wave_factory/`.
@@ -28,7 +28,7 @@ Flags: skip_harvest=True, skip_scout=False
 ## Unknown miner (unsolvables — you do not need to do this)
 
 - mine_unknowns exit **0**  staged unknowns=0
-  `[mine-unknowns] scanned=464 gap-hits=0 (deduped)`
+  `[mine-unknowns] scanned=504 gap-hits=0 (deduped)`
   `[mine-unknowns] staged under drafts/unknowns_harvest`
   `Promote unknowns only: python scripts/harvesters/promote_unknowns.py --apply`
   `Do not promote bridges from this path.`
